@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:56:25.800231+08:00",
+  "generated_at": "2026-11-30T12:29:46.266099+08:00",
   "sources": [
     {
       "name": "Agent-Reach",
@@ -16,9 +16,9 @@
       "status": "ok",
       "item_count": 1,
       "error": "",
-      "started_at": "2026-11-29T11:53:58.849322+08:00",
-      "finished_at": "2026-11-29T11:53:59.661586+08:00",
-      "duration_seconds": 0.812,
+      "started_at": "2026-11-30T12:27:22.026653+08:00",
+      "finished_at": "2026-11-30T12:27:22.881315+08:00",
+      "duration_seconds": 0.855,
       "max_score": 71,
       "average_score": 71.0
     },
@@ -36,9 +36,9 @@
       "status": "ok",
       "item_count": 1,
       "error": "",
-      "started_at": "2026-11-29T11:53:59.661609+08:00",
-      "finished_at": "2026-11-29T11:54:00.327542+08:00",
-      "duration_seconds": 0.666,
+      "started_at": "2026-11-30T12:27:22.881348+08:00",
+      "finished_at": "2026-11-30T12:27:23.537496+08:00",
+      "duration_seconds": 0.656,
       "max_score": 61,
       "average_score": 61.0
     },
@@ -56,9 +56,9 @@
       "status": "ok",
       "item_count": 1,
       "error": "",
-      "started_at": "2026-11-29T11:54:00.327577+08:00",
-      "finished_at": "2026-11-29T11:54:01.152263+08:00",
-      "duration_seconds": 0.825,
+      "started_at": "2026-11-30T12:27:23.537521+08:00",
+      "finished_at": "2026-11-30T12:27:24.363860+08:00",
+      "duration_seconds": 0.826,
       "max_score": 75,
       "average_score": 75.0
     },
@@ -75,14 +75,14 @@
         "网页抓取与信息入口",
         "AI 编程与工具调用稳定性"
       ],
-      "status": "ok",
+      "status": "partial",
       "item_count": 8,
-      "error": "",
-      "started_at": "2026-11-29T11:54:01.152284+08:00",
-      "finished_at": "2026-11-29T11:54:04.101695+08:00",
-      "duration_seconds": 2.949,
-      "max_score": 24,
-      "average_score": 18.0
+      "error": "trafilatura returned empty response",
+      "started_at": "2026-11-30T12:27:24.363883+08:00",
+      "finished_at": "2026-11-30T12:27:27.648780+08:00",
+      "duration_seconds": 3.285,
+      "max_score": 32,
+      "average_score": 20.12
     },
     {
       "name": "GitHub Blog",
@@ -99,9 +99,9 @@
       "status": "ok",
       "item_count": 5,
       "error": "",
-      "started_at": "2026-11-29T11:54:04.101717+08:00",
-      "finished_at": "2026-11-29T11:54:04.612874+08:00",
-      "duration_seconds": 0.511,
+      "started_at": "2026-11-30T12:27:27.648809+08:00",
+      "finished_at": "2026-11-30T12:27:28.195014+08:00",
+      "duration_seconds": 0.546,
       "max_score": 32,
       "average_score": 27.0
     },
@@ -120,9 +120,9 @@
       "status": "ok",
       "item_count": 5,
       "error": "",
-      "started_at": "2026-11-29T11:54:04.612897+08:00",
-      "finished_at": "2026-11-29T11:54:06.006265+08:00",
-      "duration_seconds": 1.393,
+      "started_at": "2026-11-30T12:27:28.195040+08:00",
+      "finished_at": "2026-11-30T12:27:29.456058+08:00",
+      "duration_seconds": 1.261,
       "max_score": 39,
       "average_score": 28.0
     },
@@ -141,9 +141,9 @@
       "status": "empty",
       "item_count": 0,
       "error": "",
-      "started_at": "2026-11-29T11:54:06.006290+08:00",
-      "finished_at": "2026-11-29T11:54:06.287287+08:00",
-      "duration_seconds": 0.281,
+      "started_at": "2026-11-30T12:27:29.456085+08:00",
+      "finished_at": "2026-11-30T12:27:29.726224+08:00",
+      "duration_seconds": 0.27,
       "max_score": 0,
       "average_score": 0.0
     },
@@ -161,9 +161,9 @@
       "status": "empty",
       "item_count": 0,
       "error": "",
-      "started_at": "2026-11-29T11:54:06.287318+08:00",
-      "finished_at": "2026-11-29T11:54:06.865675+08:00",
-      "duration_seconds": 0.578,
+      "started_at": "2026-11-30T12:27:29.726257+08:00",
+      "finished_at": "2026-11-30T12:27:30.323237+08:00",
+      "duration_seconds": 0.597,
       "max_score": 0,
       "average_score": 0.0
     },
@@ -182,9 +182,9 @@
       "status": "empty",
       "item_count": 0,
       "error": "",
-      "started_at": "2026-11-29T11:54:06.865706+08:00",
-      "finished_at": "2026-11-29T11:54:06.956986+08:00",
-      "duration_seconds": 0.091,
+      "started_at": "2026-11-30T12:27:30.323288+08:00",
+      "finished_at": "2026-11-30T12:27:30.428460+08:00",
+      "duration_seconds": 0.105,
       "max_score": 0,
       "average_score": 0.0
     },
@@ -203,11 +203,11 @@
       "status": "partial",
       "item_count": 8,
       "error": "trafilatura returned empty response; trafilatura returned empty response; trafilatura returned empty response",
-      "started_at": "2026-11-29T11:54:06.957011+08:00",
-      "finished_at": "2026-11-29T11:54:07.314380+08:00",
-      "duration_seconds": 0.357,
-      "max_score": 8,
-      "average_score": 4.62
+      "started_at": "2026-11-30T12:27:30.428491+08:00",
+      "finished_at": "2026-11-30T12:27:30.877703+08:00",
+      "duration_seconds": 0.449,
+      "max_score": 9,
+      "average_score": 5.38
     },
     {
       "name": "Simon Willison",
@@ -225,11 +225,11 @@
       "status": "ok",
       "item_count": 5,
       "error": "",
-      "started_at": "2026-11-29T11:54:07.314412+08:00",
-      "finished_at": "2026-11-29T11:54:07.576887+08:00",
-      "duration_seconds": 0.262,
+      "started_at": "2026-11-30T12:27:30.877742+08:00",
+      "finished_at": "2026-11-30T12:27:31.177487+08:00",
+      "duration_seconds": 0.3,
       "max_score": 41,
-      "average_score": 35.6
+      "average_score": 36.2
     },
     {
       "name": "Daily JS",
@@ -245,9 +245,9 @@
       "status": "empty",
       "item_count": 0,
       "error": "",
-      "started_at": "2026-11-29T11:54:07.576906+08:00",
-      "finished_at": "2026-11-29T11:56:22.928778+08:00",
-      "duration_seconds": 135.352,
+      "started_at": "2026-11-30T12:27:31.177509+08:00",
+      "finished_at": "2026-11-30T12:29:44.816789+08:00",
+      "duration_seconds": 133.639,
       "max_score": 0,
       "average_score": 0.0
     },
@@ -267,9 +267,9 @@
       "status": "ok",
       "item_count": 1,
       "error": "",
-      "started_at": "2026-11-29T11:56:22.928816+08:00",
-      "finished_at": "2026-11-29T11:56:24.523228+08:00",
-      "duration_seconds": 1.594,
+      "started_at": "2026-11-30T12:29:44.816831+08:00",
+      "finished_at": "2026-11-30T12:29:45.053852+08:00",
+      "duration_seconds": 0.237,
       "max_score": 63,
       "average_score": 63.0
     },
@@ -289,17 +289,17 @@
       "status": "ok",
       "item_count": 1,
       "error": "",
-      "started_at": "2026-11-29T11:56:24.523247+08:00",
-      "finished_at": "2026-11-29T11:56:25.797286+08:00",
-      "duration_seconds": 1.274,
+      "started_at": "2026-11-30T12:29:45.053873+08:00",
+      "finished_at": "2026-11-30T12:29:46.263401+08:00",
+      "duration_seconds": 1.21,
       "max_score": 63,
       "average_score": 63.0
     }
   ],
   "summary": {
-    "ok": 9,
+    "ok": 8,
     "empty": 4,
-    "partial": 1
+    "partial": 2
   },
   "states": {
     "keep": 8,
