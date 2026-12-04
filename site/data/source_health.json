@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:17:42.862219+08:00",
+  "generated_at": "2026-12-04T19:41:12.501707+08:00",
   "sources": [
     {
       "name": "Agent-Reach",
@@ -16,9 +16,9 @@
       "status": "ok",
       "item_count": 1,
       "error": "",
-      "started_at": "2026-12-04T06:15:12.532320+08:00",
-      "finished_at": "2026-12-04T06:15:13.453491+08:00",
-      "duration_seconds": 0.921,
+      "started_at": "2026-12-04T19:38:44.337840+08:00",
+      "finished_at": "2026-12-04T19:38:45.348988+08:00",
+      "duration_seconds": 1.011,
       "max_score": 71,
       "average_score": 71.0
     },
@@ -36,9 +36,9 @@
       "status": "ok",
       "item_count": 1,
       "error": "",
-      "started_at": "2026-12-04T06:15:13.453518+08:00",
-      "finished_at": "2026-12-04T06:15:14.556884+08:00",
-      "duration_seconds": 1.103,
+      "started_at": "2026-12-04T19:38:45.349012+08:00",
+      "finished_at": "2026-12-04T19:38:46.432873+08:00",
+      "duration_seconds": 1.084,
       "max_score": 61,
       "average_score": 61.0
     },
@@ -56,9 +56,9 @@
       "status": "ok",
       "item_count": 1,
       "error": "",
-      "started_at": "2026-12-04T06:15:14.556908+08:00",
-      "finished_at": "2026-12-04T06:15:15.473846+08:00",
-      "duration_seconds": 0.917,
+      "started_at": "2026-12-04T19:38:46.432895+08:00",
+      "finished_at": "2026-12-04T19:38:47.414548+08:00",
+      "duration_seconds": 0.982,
       "max_score": 75,
       "average_score": 75.0
     },
@@ -78,11 +78,11 @@
       "status": "ok",
       "item_count": 8,
       "error": "",
-      "started_at": "2026-12-04T06:15:15.473868+08:00",
-      "finished_at": "2026-12-04T06:15:17.912941+08:00",
-      "duration_seconds": 2.439,
-      "max_score": 30,
-      "average_score": 23.62
+      "started_at": "2026-12-04T19:38:47.414567+08:00",
+      "finished_at": "2026-12-04T19:38:50.559317+08:00",
+      "duration_seconds": 3.145,
+      "max_score": 28,
+      "average_score": 20.38
     },
     {
       "name": "GitHub Blog",
@@ -99,9 +99,9 @@
       "status": "ok",
       "item_count": 5,
       "error": "",
-      "started_at": "2026-12-04T06:15:17.912965+08:00",
-      "finished_at": "2026-12-04T06:15:18.226228+08:00",
-      "duration_seconds": 0.313,
+      "started_at": "2026-12-04T19:38:50.559339+08:00",
+      "finished_at": "2026-12-04T19:38:51.168619+08:00",
+      "duration_seconds": 0.609,
       "max_score": 35,
       "average_score": 30.8
     },
@@ -120,9 +120,9 @@
       "status": "ok",
       "item_count": 5,
       "error": "",
-      "started_at": "2026-12-04T06:15:18.226250+08:00",
-      "finished_at": "2026-12-04T06:15:19.615929+08:00",
-      "duration_seconds": 1.39,
+      "started_at": "2026-12-04T19:38:51.168637+08:00",
+      "finished_at": "2026-12-04T19:38:52.655594+08:00",
+      "duration_seconds": 1.487,
       "max_score": 42,
       "average_score": 27.4
     },
@@ -141,9 +141,9 @@
       "status": "empty",
       "item_count": 0,
       "error": "",
-      "started_at": "2026-12-04T06:15:19.615954+08:00",
-      "finished_at": "2026-12-04T06:15:19.817622+08:00",
-      "duration_seconds": 0.202,
+      "started_at": "2026-12-04T19:38:52.655617+08:00",
+      "finished_at": "2026-12-04T19:38:52.851704+08:00",
+      "duration_seconds": 0.196,
       "max_score": 0,
       "average_score": 0.0
     },
@@ -161,9 +161,9 @@
       "status": "empty",
       "item_count": 0,
       "error": "",
-      "started_at": "2026-12-04T06:15:19.817659+08:00",
-      "finished_at": "2026-12-04T06:15:20.236611+08:00",
-      "duration_seconds": 0.419,
+      "started_at": "2026-12-04T19:38:52.851736+08:00",
+      "finished_at": "2026-12-04T19:38:53.440026+08:00",
+      "duration_seconds": 0.588,
       "max_score": 0,
       "average_score": 0.0
     },
@@ -182,9 +182,9 @@
       "status": "empty",
       "item_count": 0,
       "error": "",
-      "started_at": "2026-12-04T06:15:20.236645+08:00",
-      "finished_at": "2026-12-04T06:15:20.343480+08:00",
-      "duration_seconds": 0.107,
+      "started_at": "2026-12-04T19:38:53.440061+08:00",
+      "finished_at": "2026-12-04T19:38:53.643028+08:00",
+      "duration_seconds": 0.203,
       "max_score": 0,
       "average_score": 0.0
     },
@@ -203,11 +203,11 @@
       "status": "partial",
       "item_count": 8,
       "error": "trafilatura returned empty response; trafilatura returned empty response; trafilatura returned empty response",
-      "started_at": "2026-12-04T06:15:20.343507+08:00",
-      "finished_at": "2026-12-04T06:15:20.647057+08:00",
-      "duration_seconds": 0.304,
-      "max_score": 14,
-      "average_score": 8.12
+      "started_at": "2026-12-04T19:38:53.643055+08:00",
+      "finished_at": "2026-12-04T19:38:54.289563+08:00",
+      "duration_seconds": 0.647,
+      "max_score": 7,
+      "average_score": 4.25
     },
     {
       "name": "Simon Willison",
@@ -225,11 +225,11 @@
       "status": "ok",
       "item_count": 5,
       "error": "",
-      "started_at": "2026-12-04T06:15:20.647091+08:00",
-      "finished_at": "2026-12-04T06:15:21.566416+08:00",
-      "duration_seconds": 0.919,
+      "started_at": "2026-12-04T19:38:54.289598+08:00",
+      "finished_at": "2026-12-04T19:38:54.699860+08:00",
+      "duration_seconds": 0.41,
       "max_score": 40,
-      "average_score": 35.0
+      "average_score": 34.0
     },
     {
       "name": "Daily JS",
@@ -245,9 +245,9 @@
       "status": "empty",
       "item_count": 0,
       "error": "",
-      "started_at": "2026-12-04T06:15:21.566451+08:00",
-      "finished_at": "2026-12-04T06:17:38.050650+08:00",
-      "duration_seconds": 136.484,
+      "started_at": "2026-12-04T19:38:54.699880+08:00",
+      "finished_at": "2026-12-04T19:41:08.790905+08:00",
+      "duration_seconds": 134.091,
       "max_score": 0,
       "average_score": 0.0
     },
@@ -267,11 +267,11 @@
       "status": "ok",
       "item_count": 1,
       "error": "",
-      "started_at": "2026-12-04T06:17:38.050693+08:00",
-      "finished_at": "2026-12-04T06:17:40.302304+08:00",
-      "duration_seconds": 2.252,
-      "max_score": 63,
-      "average_score": 63.0
+      "started_at": "2026-12-04T19:41:08.790951+08:00",
+      "finished_at": "2026-12-04T19:41:10.392256+08:00",
+      "duration_seconds": 1.601,
+      "max_score": 47,
+      "average_score": 47.0
     },
     {
       "name": "GitHub Trending",
@@ -289,11 +289,11 @@
       "status": "ok",
       "item_count": 1,
       "error": "",
-      "started_at": "2026-12-04T06:17:40.302326+08:00",
-      "finished_at": "2026-12-04T06:17:42.859266+08:00",
-      "duration_seconds": 2.557,
-      "max_score": 63,
-      "average_score": 63.0
+      "started_at": "2026-12-04T19:41:10.392277+08:00",
+      "finished_at": "2026-12-04T19:41:12.499030+08:00",
+      "duration_seconds": 2.107,
+      "max_score": 44,
+      "average_score": 44.0
     }
   ],
   "summary": {
